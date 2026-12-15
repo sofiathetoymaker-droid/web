@@ -10,6 +10,8 @@
   <link rel="preload" href="assets/URWGothic-Demi.otf" as="font" type="font/otf" crossorigin>
   <link rel="stylesheet" href="styles-2fa120d252f0.css">
   <script src="app-1a290cf21fca.js" defer></script>
+  <link rel="stylesheet" href="carrusel.css">
+  <script src="carrusel.js" defer></script>
 </head>
 <body id="inicio">
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -35,9 +37,22 @@
           <a class="button secondary" href="#apoyos">Ver apoyo INACAP</a>
         </div>
       </div>
-      <a class="hero-art" href="https://xd.adobe.com/view/8a9f8d3b-ba08-4d71-b74e-3d5989ed23de-dfcc/?fullscreen&amp;hints=off" target="_blank" rel="noopener noreferrer" aria-label="Abrir el prototipo de la app Mente Lúdica en Adobe XD, en una pestaña nueva">
-        <img src="assets/hero-approved.svg" alt="Vista de Herramientas en la app Mente Lúdica, con respiración, meditación, sonidos y juegos antiestrés" width="615" height="520" fetchpriority="high">
-      </a>
+      <section id="vista-app" aria-label="Vista previa de la app" aria-roledescription="carrusel">
+        <div class="escena">
+          <div class="movil">
+            <div class="captura" role="img" aria-label="Inicio con registro del estado de ánimo y accesos rápidos" data-name="Inicio" style="background-position:0.17006802721088435% 50%"></div>
+            <div class="captura" role="img" aria-label="Ejercicio de respiración de dos o cinco minutos" data-name="Respiración" style="background-position:25% 50%" hidden></div>
+            <div class="captura" role="img" aria-label="Selección de meditaciones guiadas" data-name="Meditaciones" style="background-position:49.82993197278912% 50%" hidden></div>
+            <div class="captura" role="img" aria-label="Reproductor de meditación de tres minutos" data-name="Una pausa breve" style="background-position:74.65986394557824% 50%" hidden></div>
+            <div class="captura" role="img" aria-label="Menú de herramientas y orientación" data-name="Herramientas" style="background-position:99.48979591836735% 50%" hidden></div>
+          </div>
+        </div>
+        <div class="mandos">
+          <button type="button" data-step="-1" aria-label="Pantalla anterior"></button>
+          <div><small>Vista previa de la app</small><strong aria-live="polite" aria-atomic="true">Inicio · 1 de 5</strong></div>
+          <button type="button" data-step="1" aria-label="Pantalla siguiente"></button>
+        </div>
+      </section>
     </section>
 
     <section id="programa" class="program-section" aria-labelledby="programa-titulo">
@@ -184,12 +199,12 @@
       <p class="small-note">Esta vista permite probar una pausa sencilla. No mide tu ansiedad ni reemplaza atención profesional.</p>
     </section>
     <section id="panel-meditacion" class="tab-panel" role="tabpanel" aria-labelledby="tab-meditacion" tabindex="0" hidden>
-      <h3>Una pausa breve</h3><p>La propuesta de la app reúne meditaciones cortas, como «Una pausa breve» y «Volver al presente», para elegir según tu tiempo.</p><p>Puedes explorar sus pantallas en el prototipo de la aplicación.</p>
+      <h3>Una pausa breve</h3><p>La propuesta de la app reúne meditaciones cortas, como «Una pausa breve» y «Volver al presente», para elegir según tu tiempo.</p><p>Puedes explorar sus pantallas en la vista previa de la app.</p>
     </section>
     <section id="panel-sonidos" class="tab-panel" role="tabpanel" aria-labelledby="tab-sonidos" tabindex="0" hidden>
-      <h3>Un ambiente para tu pausa</h3><p>La app propone sonidos de naturaleza y ambiente para acompañar momentos de descanso o estudio.</p><p>En esta web puedes conocer la propuesta. Los controles y pantallas de sonidos se muestran en el prototipo de la app; aquí no se reproduce audio.</p>
+      <h3>Un ambiente para tu pausa</h3><p>La app propone sonidos de naturaleza y ambiente para acompañar momentos de descanso o estudio.</p><p>El audio está disponible solo en la propuesta de la app.</p>
     </section>
-    <a class="button secondary dialog-app-link" href="https://xd.adobe.com/view/8a9f8d3b-ba08-4d71-b74e-3d5989ed23de-dfcc/?fullscreen&amp;hints=off" target="_blank" rel="noopener noreferrer">Ver prototipo de la app<span class="sr-only"> en una pestaña nueva</span></a>
+    <a class="button secondary dialog-app-link" href="#vista-app" data-close-on-navigate>Ver pantallas de la app</a>
   </dialog>
 
   <dialog id="dialog-juegos" aria-labelledby="juegos-titulo" class="content-dialog">
@@ -213,7 +228,7 @@
       <div class="drawing-actions"><button id="add-stroke" type="button" class="button secondary">Añadir un trazo</button><button id="clear-drawing" type="button" class="text-button">Limpiar lienzo</button></div>
       <p id="drawing-status" class="sr-only" role="status" aria-live="polite"></p>
     </section>
-    <a class="button secondary dialog-app-link" href="https://xd.adobe.com/view/8a9f8d3b-ba08-4d71-b74e-3d5989ed23de-dfcc/?fullscreen&amp;hints=off" target="_blank" rel="noopener noreferrer">Ver prototipo de la app<span class="sr-only"> en una pestaña nueva</span></a>
+    <a class="button secondary dialog-app-link" href="#vista-app" data-close-on-navigate>Ver pantallas de la app</a>
   </dialog>
 
   <dialog id="dialog-espacios" aria-labelledby="espacios-titulo" class="content-dialog">
@@ -262,7 +277,7 @@
     <p class="eyebrow">Mente Lúdica</p><h2 id="acerca-titulo">Acerca del proyecto</h2>
     <p>Propuesta académica de Taller de Título que plantea un programa educativo de bienestar para estudiantes de INACAP Rancagua. Busca acompañar la autorregulación emocional y acercar herramientas de autocuidado para afrontar el estrés y la ansiedad de la vida académica, mediante recursos digitales, actividades y orientación institucional.</p>
     <h3>Alcance de esta web</h3><p>Presenta el programa y permite explorar demostraciones. No es una plataforma oficial de INACAP, no ofrece diagnóstico ni atención psicológica, y no reemplaza apoyo profesional.</p>
-    <h3>Privacidad de las demostraciones</h3><p>Esta página no solicita registros ni datos de salud. Los colores, trazos y el estado de la pausa se mantienen solo mientras esta página está abierta: no se guardan en una cuenta ni se envían como formularios.</p><p>Al abrir INACAP o el prototipo de Adobe XD, pasarás a un sitio externo con sus propias condiciones de acceso y privacidad.</p>
+    <h3>Privacidad de las demostraciones</h3><p>Esta página no solicita registros ni datos de salud. Los colores, trazos y el estado de la pausa se mantienen solo mientras esta página está abierta: no se guardan en una cuenta ni se envían como formularios.</p><p>Al abrir un enlace de INACAP, pasarás a un sitio externo con sus propias condiciones de acceso y privacidad.</p>
     <p class="small-note">Recursos institucionales consultados el 8 de diciembre de 2026.</p>
   </dialog>
 </body>
